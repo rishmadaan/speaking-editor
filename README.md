@@ -123,6 +123,8 @@ The default free voice uses the `msedge-tts` package to reach the same general s
 
 **A very long note in Reading view is not highlighting.** Reading view can virtualize (unload) offscreen text in long notes, which this version cannot align against, so it fails safe to no highlight rather than a wrong one. Live Preview is unaffected. This is a known limit on the roadmap.
 
+**Something else, or an idea?** Ask in [Discussions](https://github.com/rishmadaan/speaking-editor/discussions). Bugs go in [issues](https://github.com/rishmadaan/speaking-editor/issues).
+
 ## Commands
 
 | Command | What it does |
